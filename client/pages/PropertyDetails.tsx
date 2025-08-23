@@ -19,7 +19,12 @@ export default function PropertyDetails() {
     title: "Modern Luxury Villa",
     location: "1234 Beverly Hills Drive, Beverly Hills, CA 90210",
     price: "$2,850,000",
-    images: ["/placeholder.svg", "/placeholder.svg", "/placeholder.svg", "/placeholder.svg"],
+    images: [
+      "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg",
+      "https://images.pexels.com/photos/5028927/pexels-photo-5028927.jpeg",
+      "https://images.pexels.com/photos/33543638/pexels-photo-33543638.jpeg",
+      "https://images.pexels.com/photos/14384535/pexels-photo-14384535.jpeg"
+    ],
     beds: 5,
     baths: 4,
     sqft: "4,200",
@@ -41,7 +46,7 @@ export default function PropertyDetails() {
       name: "Sarah Johnson",
       phone: "(555) 123-4567",
       email: "sarah@estateflow.com",
-      image: "/placeholder.svg"
+      image: "https://images.pexels.com/photos/8815915/pexels-photo-8815915.jpeg"
     }
   };
 
