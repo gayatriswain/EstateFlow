@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Search, MapPin, Bed, Bath, Square, Star, Phone, Mail, ArrowRight, Play } from "lucide-react";
+import { Search, MapPin, Bed, Bath, Square, Star, Phone, ArrowRight, Play } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function Index() {
@@ -59,33 +59,7 @@ export default function Index() {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
-      {/* Header */}
-      <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-gradient-to-r from-primary to-gold rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">E</span>
-            </div>
-            <span className="font-display font-bold text-xl">EstateFlow</span>
-          </div>
-          
-          <nav className="hidden md:flex items-center space-x-8">
-            <Link to="/" className="text-foreground hover:text-primary transition-colors">Home</Link>
-            <Link to="/properties" className="text-muted-foreground hover:text-primary transition-colors">Properties</Link>
-            <Link to="/about" className="text-muted-foreground hover:text-primary transition-colors">About</Link>
-            <Link to="/contact" className="text-muted-foreground hover:text-primary transition-colors">Contact</Link>
-          </nav>
-
-          <div className="flex items-center space-x-4">
-            <Button variant="ghost" size="sm" className="hidden md:flex">
-              <Phone className="w-4 h-4 mr-2" />
-              (555) 123-4567
-            </Button>
-            <Button>Get Started</Button>
-          </div>
-        </div>
-      </header>
+    <div>
 
       {/* Hero Section */}
       <section className="relative py-20 lg:py-32 hero-gradient text-white overflow-hidden">
