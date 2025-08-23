@@ -186,9 +186,11 @@ export default function Index() {
                     ))}
                   </div>
 
-                  <Button className="w-full group">
-                    View Details
-                    <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                  <Button className="w-full group" asChild>
+                    <Link to={`/property/${property.id}`}>
+                      View Details
+                      <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                    </Link>
                   </Button>
                 </CardContent>
               </Card>
