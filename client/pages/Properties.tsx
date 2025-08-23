@@ -4,8 +4,26 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Search, Filter, Grid, List, MapPin, Bed, Bath, Square, Star, Heart, ArrowRight } from "lucide-react";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  Search,
+  Filter,
+  Grid,
+  List,
+  MapPin,
+  Bed,
+  Bath,
+  Square,
+  Star,
+  Heart,
+  ArrowRight,
+} from "lucide-react";
 
 export default function Properties() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -26,14 +44,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.9,
       features: ["Pool", "Garden", "Garage"],
-      listedDate: "2024-01-15"
+      listedDate: "2024-01-15",
     },
     {
       id: 2,
       title: "Downtown Penthouse",
       location: "Manhattan, NY",
       price: "$5,200,000",
-      image: "https://images.pexels.com/photos/8572163/pexels-photo-8572163.jpeg",
+      image:
+        "https://images.pexels.com/photos/8572163/pexels-photo-8572163.jpeg",
       beds: 3,
       baths: 3,
       sqft: "2,800",
@@ -41,14 +60,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.8,
       features: ["City View", "Balcony", "Concierge"],
-      listedDate: "2024-01-10"
+      listedDate: "2024-01-10",
     },
     {
       id: 3,
       title: "Seaside Contemporary",
       location: "Malibu, CA",
       price: "$3,750,000",
-      image: "https://images.pexels.com/photos/14384535/pexels-photo-14384535.jpeg",
+      image:
+        "https://images.pexels.com/photos/14384535/pexels-photo-14384535.jpeg",
       beds: 4,
       baths: 3,
       sqft: "3,500",
@@ -56,14 +76,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.9,
       features: ["Ocean View", "Deck", "Beach Access"],
-      listedDate: "2024-01-08"
+      listedDate: "2024-01-08",
     },
     {
       id: 4,
       title: "Monaco Marina Residence",
       location: "Monaco, MC",
       price: "$6,500,000",
-      image: "https://images.pexels.com/photos/18341129/pexels-photo-18341129.jpeg",
+      image:
+        "https://images.pexels.com/photos/18341129/pexels-photo-18341129.jpeg",
       beds: 4,
       baths: 4,
       sqft: "3,800",
@@ -71,14 +92,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.8,
       features: ["Marina View", "Yacht Access", "Concierge"],
-      listedDate: "2024-01-05"
+      listedDate: "2024-01-05",
     },
     {
       id: 5,
       title: "Luxury Pool Villa",
       location: "Miami, FL",
       price: "$4,200,000",
-      image: "https://images.pexels.com/photos/5028927/pexels-photo-5028927.jpeg",
+      image:
+        "https://images.pexels.com/photos/5028927/pexels-photo-5028927.jpeg",
       beds: 5,
       baths: 4,
       sqft: "4,500",
@@ -86,7 +108,7 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.9,
       features: ["Infinity Pool", "Ocean View", "Modern Design"],
-      listedDate: "2024-01-03"
+      listedDate: "2024-01-03",
     },
     {
       id: 6,
@@ -101,14 +123,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.5,
       features: ["Large Yard", "2-Car Garage", "Updated Kitchen"],
-      listedDate: "2024-01-01"
+      listedDate: "2024-01-01",
     },
     {
       id: 7,
       title: "Luxury Kitchen Estate",
       location: "Napa Valley, CA",
       price: "$5,800,000",
-      image: "https://images.pexels.com/photos/33543638/pexels-photo-33543638.jpeg",
+      image:
+        "https://images.pexels.com/photos/33543638/pexels-photo-33543638.jpeg",
       beds: 6,
       baths: 5,
       sqft: "5,500",
@@ -116,14 +139,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.9,
       features: ["Gourmet Kitchen", "Wine Cellar", "Vineyard Views"],
-      listedDate: "2023-12-28"
+      listedDate: "2023-12-28",
     },
     {
       id: 8,
       title: "Beachfront Paradise",
       location: "Hamptons, NY",
       price: "$7,200,000",
-      image: "https://images.pexels.com/photos/14384535/pexels-photo-14384535.jpeg",
+      image:
+        "https://images.pexels.com/photos/14384535/pexels-photo-14384535.jpeg",
       beds: 5,
       baths: 4,
       sqft: "4,800",
@@ -131,14 +155,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 5.0,
       features: ["Private Beach", "Deck", "Panoramic Views"],
-      listedDate: "2023-12-25"
+      listedDate: "2023-12-25",
     },
     {
       id: 9,
       title: "City View Penthouse",
       location: "Chicago, IL",
       price: "$3,200,000",
-      image: "https://images.pexels.com/photos/8572163/pexels-photo-8572163.jpeg",
+      image:
+        "https://images.pexels.com/photos/8572163/pexels-photo-8572163.jpeg",
       beds: 3,
       baths: 3,
       sqft: "2,600",
@@ -146,12 +171,15 @@ export default function Properties() {
       status: "For Sale",
       rating: 4.7,
       features: ["Skyline Views", "Private Terrace", "High-End Finishes"],
-      listedDate: "2023-12-20"
-    }
+      listedDate: "2023-12-20",
+    },
   ];
 
-  const PropertyCard = ({ property }: { property: typeof properties[0] }) => (
-    <Card key={property.id} className="group hover:shadow-2xl transition-all duration-300 overflow-hidden">
+  const PropertyCard = ({ property }: { property: (typeof properties)[0] }) => (
+    <Card
+      key={property.id}
+      className="group hover:shadow-2xl transition-all duration-300 overflow-hidden"
+    >
       <div className="relative overflow-hidden">
         <img
           src={property.image}
@@ -184,8 +212,12 @@ export default function Properties() {
             </div>
           </div>
           <div className="text-right">
-            <div className="text-xl font-bold text-primary">{property.price}</div>
-            <Badge variant="outline" className="text-xs">{property.type}</Badge>
+            <div className="text-xl font-bold text-primary">
+              {property.price}
+            </div>
+            <Badge variant="outline" className="text-xs">
+              {property.type}
+            </Badge>
           </div>
         </div>
 
@@ -292,7 +324,9 @@ export default function Properties() {
             Showing {properties.length} of 250+ properties
           </p>
           <div className="flex items-center gap-2">
-            <span className="text-sm text-muted-foreground">Results per page:</span>
+            <span className="text-sm text-muted-foreground">
+              Results per page:
+            </span>
             <Select defaultValue="12">
               <SelectTrigger className="w-20">
                 <SelectValue />
@@ -308,11 +342,13 @@ export default function Properties() {
         </div>
 
         {/* Properties Grid */}
-        <div className={`grid gap-8 mb-12 ${
-          viewMode === "grid"
-            ? "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
-            : "grid-cols-1"
-        }`}>
+        <div
+          className={`grid gap-8 mb-12 ${
+            viewMode === "grid"
+              ? "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+              : "grid-cols-1"
+          }`}
+        >
           {properties.map((property) => (
             <PropertyCard key={property.id} property={property} />
           ))}
@@ -321,10 +357,18 @@ export default function Properties() {
         {/* Pagination */}
         <div className="flex justify-center">
           <div className="flex items-center gap-2">
-            <Button variant="outline" disabled>Previous</Button>
-            <Button variant="default" size="sm">1</Button>
-            <Button variant="outline" size="sm">2</Button>
-            <Button variant="outline" size="sm">3</Button>
+            <Button variant="outline" disabled>
+              Previous
+            </Button>
+            <Button variant="default" size="sm">
+              1
+            </Button>
+            <Button variant="outline" size="sm">
+              2
+            </Button>
+            <Button variant="outline" size="sm">
+              3
+            </Button>
             <Button variant="outline">Next</Button>
           </div>
         </div>
